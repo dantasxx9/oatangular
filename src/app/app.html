@@ -1,0 +1,20 @@
+<div class="container">
+  <span class="titulo">Contador</span>
+
+  <div class="display">
+    <span
+      class="valor"
+      [class.positivo]="contador() > 0"
+      [class.negativo]="contador() < 0"
+    >{{ contador() }}</span>
+    <span class="label-estado">
+      {{ contador() > 0 ? 'positivo' : contador() < 0 ? 'negativo' : 'zero' }}
+    </span>
+  </div>
+
+  <div class="botoes">
+    <button class="btn btn-diminuir" (click)="diminuir()">−</button>
+    <button class="btn btn-reset" (click)="resetar()" title="Resetar">↺</button>
+    <button class="btn btn-aumentar" (click)="aumentar()">+</button>
+  </div>
+</div>
